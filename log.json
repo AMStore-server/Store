@@ -4518,5 +4518,15 @@
     "MessaggioAPP": "",
     "Timestamp": "16/01/2025 15:57:47",
     "Username": "elvitto"
+  },
+  {
+    "LogRegisterAccount": "",
+    "MessaggioRegisterAccount": "",
+    "LogLogInAccount": "",
+    "MessaggioLogInAccount": "",
+    "LogAPP": "TRUE",
+    "MessaggioAPP": "Errore: Impossibile ottenere l'URL del catalogo: Response status code does not indicate success: 404 (Not Found).",
+    "Timestamp": "30/11/2026 20:29:52",
+    "Username": "UTENTE"
   }
 ]
